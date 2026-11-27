@@ -1,0 +1,102 @@
+body {
+    margin: 20px;
+    font-family: "Times New Roman", Times, serif;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.32)), url("Sathyabama spdr.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.header img {
+    display: block;
+    margin: 0 auto;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 3px 8px #000;
+}
+
+.welcome {
+    margin-top: 10px;
+    padding: 15px;
+}
+
+.welcome > h2,
+.welcome > p {
+    text-align: center;
+}
+
+.welcome-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.session {
+    text-align: right;
+}
+
+.departments {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.department {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+}
+
+.links {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+a {
+    display: inline-block;
+    margin-right: 12px;
+    padding: 8px 14px;
+    color: white;
+    background-color: rgba(10, 44, 78, 0.78);
+    text-decoration: none;
+    text-shadow: none;
+    border: 1px solid white;
+    border-radius: 4px;
+    box-shadow: 0 3px 6px #000;
+}
+
+a:hover {
+    background-color: rgba(10, 44, 78, 1);
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .welcome-info {
+        display: block;
+    }
+
+    .session {
+        text-align: left;
+    }
+
+    .departments {
+        display: block;
+    }
+
+    .department {
+        margin-bottom: 12px;
+    }
+}
